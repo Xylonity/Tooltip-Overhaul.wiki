@@ -1,1 +1,16 @@
-Welcome to the Tooltip-Overhaul wiki!
+# Welcome to the Tooltip Overhaul Wiki!
+
+Here you’ll find all the relevant information about the mod and how to configure it.  
+Use the categories on the **rightside** of this page to navigate between sections.
+
+Inside, you’ll find detailed explanations on:
+
+- Creating **custom frames** from scratch  
+- Configuring **specific items** with special effects
+- Adding **custom overlays** and unique visual styles  
+
+Everything is explained thoroughly so you can get the most out of Tooltip Overhaul.
+
+<br><br>
+
+_Every tooltip, clearer and cleaner_
