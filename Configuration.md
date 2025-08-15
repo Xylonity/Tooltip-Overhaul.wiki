@@ -53,7 +53,7 @@ Any mod or resource pack can add compatibility without needing Tooltip Overhaul 
   // This (custom_frames.json) file is the main file where you can configure custom tooltips, either via a
   // resource pack or a mod per se. The default path must be exactly:
   //
-  // resources/assets/<modid>/bettertooltips/custom_frames.json
+  // resources/assets/<modid>/tooltipoverhaul/custom_frames.json
   //
   // This is a highly configurable mod, allowing the player to specify frames (animated or not), different
   // frame types, effects, and more. Below you’ll find all possible configurations, whether for specific
@@ -64,7 +64,7 @@ Any mod or resource pack can add compatibility without needing Tooltip Overhaul 
   "customFrames": [
     {
       // Specifies the texture path for the tooltip overlay used by the custom tooltip. Default is none.
-      "texture": "enhancedtooltips:textures/overlay/default_frame.png",
+      "texture": "tooltipoverhaul:textures/overlay/default_frame.png",
 
       // Specific items that use this custom tooltip (items/blocks/etc.)
       "items": [
@@ -82,20 +82,21 @@ Any mod or resource pack can add compatibility without needing Tooltip Overhaul 
       // You can change this word/phrase here to anything you like. You can either
       // write a literal, or if the name starts with:
       //
-      //"bettertooltips.key.modid.something_you_want",
+      //"tooltipoverhaul.key.modid.something_you_want",
       //
       // you can provide translations in any mod’s language files (en_us, es_es, etc.)
       // Defaults to the item rarity name
       "itemRating": "",
 
-      // Color for the text in "itemRating". Default is dark gray
+      // Color for the text in "itemRating". 
+      // Defaults to the base rarity color
       "colorItemRating": 0xFFFFFF,
 
       // Internal border type for the custom tooltip: glint, gradient, or static (monochromatic).
       // Defaults to gradient.
       "borderType": "static",
 
-      // Color sequence for the inner border. Options include: common, uncommon,
+      // Color palette for the inner border. Options include: common, uncommon,
       // rare, epic, legendary, chaos, and custom. To use a custom color sequence,
       // set this to "custom".
       // Defaults to common.
@@ -111,23 +112,85 @@ Any mod or resource pack can add compatibility without needing Tooltip Overhaul 
         "#1bab1b"
       ],
 
-      // Decorative particles that spawn behind the item’s preview.
-      // Default is none.
-      "particles": "",
-
       // Special effect for the frame. Options are: ripples, metal_shining,
       // internal_light, spiral, rain_drops, glitch, and trails. Default is none.
-      "specialEffect": "spiral"
+      "specialEffect": "spiral",
+
+      // Whether to enable or disable custom tooltips for the specified items/tags
+      "disableTooltip": false,
     },
     {
       "texture": "...",
-      "tags": [
+      "items": [
         "..."
       ],
       ...
     },
     {
       ...
+    }
+  ]
+}
+```
+
+## JSON Example
+
+```json
+{
+  "frames": [
+    {
+      "texture": "tooltipsoverhaul:textures/overlay/demonic_frame.png",
+      "items": [
+        "minecraft:netherite_sword",
+        "minecraft:gray_wool",
+        "minecraft:golden_apple"
+      ],
+      "tags": [
+        "minecraft:axes"
+      ],
+      "itemRating": "",
+      "colorItemRating": 11184810,
+      "borderType": "gradient",
+      "gradientType": "",
+      "gradientColors": [
+        "#555555",
+        "#5bfe5b",
+        "#1bab1b"
+      ],
+      "specialEffect": "spiral"
+    },
+    {
+      "texture": "tooltipsoverhaul:textures/overlay/angelical_frame.png",
+      "items": [
+        "minecraft:diamond_sword"
+      ],
+      "specialEffect": "ripples"
+    },
+    {
+      "items": [
+        "minecraft:iron_sword"
+      ],
+      "specialEffect": "ripples"
+    },
+    {
+      "texture": "tooltipsoverhaul:textures/overlay/battle_frame.png",
+      "items": [
+        "minecraft:netherite_pickaxe"
+      ],
+      "specialEffect": "cinder"
+
+    },
+    {
+      "texture": "tooltipsoverhaul:textures/overlay/fire_frame.png",
+      "items": [
+        "minecraft:netherite_ingot"
+      ]
+    },
+    {
+      "texture": "tooltipsoverhaul:textures/overlay/steampunk_frame.png",
+      "items": [
+        "minecraft:diamond_chestplate"
+      ]
     }
   ]
 }
