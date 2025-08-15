@@ -53,6 +53,7 @@ You do **not** need to design all quadrants, just the ones you want to customize
 
 - Stack each frame **directly below** the previous one in a spritesheet
 - Keep each frame exactly **132 × 132 pixels**
+- For instance, a 10-frame animated overlay would need to have this exact dimensions: 132x1320
 - The mod will automatically detect the amount of frames
 
 ---
