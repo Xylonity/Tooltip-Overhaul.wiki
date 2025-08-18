@@ -1,7 +1,7 @@
 # Welcome to the Tooltip Overhaul Wiki!
 
 Here you’ll find all the relevant information about the mod and how to configure it.  
-Use the categories on the **rightside** of this page to navigate between sections.
+Use the categories on the **right side** of this page to navigate between sections.
 
 Inside, you’ll find detailed explanations on:
 
