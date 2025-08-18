@@ -85,7 +85,7 @@ JSON to apply two different bordes and effects to different items
       "gradientType": "custom",
       "borderType": "auto_static",
       "specialEffect": "stars"    
-},
+    },
     {
       "texture": "tooltipoverhaul:textures/overlay/steampunk_frame.png",
       "items": [
