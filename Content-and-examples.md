@@ -71,3 +71,30 @@ JSON to apply the fire frame to an iron sword and give it a single, custom inner
   ]
 }
 ```
+
+JSON to apply two different bordes and effects to different items
+
+```json
+{
+  "frames": [
+    {
+      "texture": "tooltipoverhaul:textures/overlay/fire_frame.png",
+      "items": [
+        "minecraft:iron_sword"
+      ],
+      "gradientType": "custom",
+      "borderType": "auto_static",
+      "specialEffect": "stars"    
+},
+    {
+      "texture": "tooltipoverhaul:textures/overlay/steampunk_frame.png",
+      "items": [
+        "minecraft:diamond_sword"
+      ],
+      "gradientType": "custom",
+      "borderType": "auto_static",
+      "specialEffect": "ripples"
+    }
+  ]
+}
+```
