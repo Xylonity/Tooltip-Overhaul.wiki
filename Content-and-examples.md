@@ -30,7 +30,7 @@ Regarding the mod’s content, so far it includes the following:
 <img width="396" height="396" alt="emerald_frame" src="https://github.com/user-attachments/assets/50345836-9cb2-4f1e-80a7-5ed1bb7473fc" />
 
 - fire_frame.png  
-![ezgif-17be4729461f0a](https://github.com/user-attachments/assets/32ca2f0b-227f-4354-9a61-4fd672696af9)
+<img width="396" height="396" alt="fire_frame" src="https://github.com/user-attachments/assets/32ca2f0b-227f-4354-9a61-4fd672696af9" />
 
 - flower_frame.png
 <img width="396" height="396" alt="flower_frame" src="https://github.com/user-attachments/assets/12fe42b0-b639-4a91-b804-318472bc4df6" />
