@@ -7,7 +7,7 @@ There are two configuration layers: a **global configuration** that applies to e
 ## 1. Global Configuration
 
 **Path**  
-config/tooltipoverhaul/tooltipoverhaul.toml
+_config/tooltipoverhaul/tooltipoverhaul.toml_
 
 **Usage**  
 The global configuration changes all tooltips at once:
