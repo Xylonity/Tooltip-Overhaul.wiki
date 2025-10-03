@@ -1,23 +1,28 @@
 # Content
 
-Regarding the mod’s content, so far it includes the following frames (overlays):
+Regarding the mod’s content, so far it includes the following:
 
 <details>
-<summary>Click here to show frames</summary>
+<summary>Click here to show the frame overlays</summary>
 
-- amber_frame.png  
-- amethyst_frame.png  
+- amber_frame.png
+- amethyst_frame.png
 - angelical_frame.png  
 - battle_frame.png  
+- cataclysm_frame.png
 - demonic_frame.png  
 - diamond_frame.png  
 - emerald_frame.png  
 - fire_frame.png  
+- flower_frame.png
 - frost_frame.png  
 - futuristic_frame.png  
+- gear_frame.png
+- guns_and_wires.png
 - king_frame.png  
 - silver_frame.png  
 - steampunk_frame.png  
+- zombie_brain_frame.png
 
 </details>
 
