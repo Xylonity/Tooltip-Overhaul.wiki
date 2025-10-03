@@ -12,13 +12,16 @@ config/tooltipoverhaul/tooltipoverhaul.toml
 **Usage**  
 The global configuration changes all tooltips at once:
 
-- Position of the secondary panel  
-- Background color  
+- Position of the second panel  
+- Change the icon background
 - Enable/disable 3D item preview
 - Text alignment and position
-- Rotation speed of 3D items  
+- Rotation speed of 3D items
 - Inner border type: `glint`, `gradient` _(default)_, `static`  
-- Other visual options
+- Etc.
+
+> **Note:** Keep in mind that the global configuration has lower priority than the specific configuration.
+If an item has a custom frame (as defined below), the configuration of that custom frame will take precedence over the global one. If a certain specific option is not defined, the global configuration will be applied instead.
 
 ---
 
