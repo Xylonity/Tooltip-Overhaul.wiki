@@ -7,7 +7,7 @@ There are two configuration layers: a **global configuration** that applies to e
 ## 1. Global Configuration
 
 **Path**  
-_config/tooltipoverhaul/tooltipoverhaul.toml_
+config/tooltipoverhaul/tooltipoverhaul.toml
 
 **Usage**  
 The global configuration changes all tooltips at once:
@@ -24,7 +24,7 @@ The global configuration changes all tooltips at once:
 
 ## 2. Per-item / Per-tag / Per-namespace Configuration
 
-This allows you to target specific items, tags or modids (namespaces) and customize their tooltip’s appearance, using a file called _custom_frames.json_.
+This allows you to target specific items, tags or modids (namespaces) and customize their tooltip’s appearance, using a file called `custom_frames.json`.
 
 **Path of custom_frames.json from Tooltip Overhaul**  
 config/tooltipoverhaul/custom_frames.json
