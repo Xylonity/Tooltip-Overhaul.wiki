@@ -1,38 +1,39 @@
 # Configuration Guide
 
-There are two configuration layers: a **global configuration** that applies to every tooltip and a **per-item/per-tag configuration** for specific items.
+There are two configuration layers: a **global configuration** that applies to every tooltip and a **per-item/per-tag/per-namespace configuration** for specific items.
 
 ---
 
 ## 1. Global Configuration
 
 **Path**  
-config/tooltipoverhaul.toml
+config/tooltipoverhaul/tooltipoverhaul.toml
 
 **Usage**  
 The global configuration changes all tooltips at once:
 
 - Position of the secondary panel  
 - Background color  
-- Enable/disable 3D item preview  
+- Enable/disable 3D item preview
+- Text alignment and position
 - Rotation speed of 3D items  
-- Inner border type: `glint` _(default)_, `gradient`, `static`  
+- Inner border type: `glint`, `gradient` _(default)_, `static`  
 - Other visual options
 
 ---
 
-## 2. Per-item / Per-tag Configuration
+## 2. Per-item / Per-tag / Per-namespace Configuration
 
-This allows you to target specific items or tags and customize their tooltip’s appearance.
+This allows you to target specific items, tags or modids (namespaces) and customize their tooltip’s appearance, using a file called _custom_frames.json_.
 
-**Path inside a mod**  
-assets/namespace/tooltipoverhaul/custom_frames.json
+**Path of custom_frames.json from Tooltip Overhaul**  
+config/tooltipoverhaul/custom_frames.json
 
-**Path inside a resource pack**  
-assets/namespace/tooltipoverhaul/custom_frames.json
+**Path of custom_frames.json inside a resource pack or a mod per se**  
+assets/<modid>/tooltipoverhaul/custom_frames.json
 
-Replace `<namespace>` with the modid you want. Personally, I recommend keeping things organized, since you can use any _existing_ modid you want.
-+ If you’re a **modpack developer** or a **casual player**, you can **create** a _resource pack_ with the modid `tooltipoverhaul`, create the `custom_frames.json` file there, and define as many custom frames as you like.
+Replace `<modid>` with the modid you want. Personally, I recommend keeping things organized, since you can use any _existing_ modid you want.
++ If you’re a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/<modid>/tooltipoverhaul_, where _<modid>_ is the mod of your choice, with as many custom frames as you want.
 + If you’re a **mod developer**, you can create that file under **your own modid** and add custom frames to any of your items you want.  
   
 Any mod or resource pack can add compatibility without needing Tooltip Overhaul as a dependency.
