@@ -64,52 +64,52 @@ Regarding the mod’s content, so far it includes the following:
 <details>
 <summary>Click here to show the icon appear animations</summary>
 
-- zoom
+- zoom  
 ![zoom](https://github.com/user-attachments/assets/50ea5b34-fd2e-4386-9777-a0c7fd9716f7)
 
-- rotate
+- rotate  
 ![rotate](https://github.com/user-attachments/assets/a03a78a3-2432-4391-9eef-a5fc024d06d5)
 
-- rotate_fast
+- rotate_fast  
 ![rotate_fast](https://github.com/user-attachments/assets/f50651dd-1d90-46cb-b46a-67a1a0a5bd70)
 
-- rotate_zoom
+- rotate_zoom  
 ![rotate_zoom](https://github.com/user-attachments/assets/4f037057-a4f1-429f-ad58-47ecf040204e)
 
-- zoom_snap
+- zoom_snap  
 ![zoom_snap](https://github.com/user-attachments/assets/b0feca31-315c-4281-bcbd-4c2400914c25)
 
-- skew
+- skew  
 ![skew](https://github.com/user-attachments/assets/a513e08b-03b6-404f-913a-45e97b47f565)
 
-- vibration
+- vibration  
 ![vibration](https://github.com/user-attachments/assets/122d3092-9af8-457f-978e-53372d7dd70e)
 
-- tilt_wave
+- tilt_wave  
 ![tilt_wave](https://github.com/user-attachments/assets/ee440be8-5621-4f03-acc8-c63fc3d4e695)
 
-- flip
+- flip  
 ![flip](https://github.com/user-attachments/assets/c61db454-60b3-478e-8c50-a0740904f149)
 
-- pendulum
+- pendulum  
 ![pendulum](https://github.com/user-attachments/assets/478b932d-fd39-433c-a17f-e41c299d81a3)
 
-- bounce
+- bounce  
 ![bounce](https://github.com/user-attachments/assets/3de95382-e3cd-46fa-ade
 
-- go_down
+- go_down  
 ![go_down](https://github.com/user-attachments/assets/71f2e947-514b-4726-9433-336ce72ee5a7)
 
-- pulse
+- pulse  
 ![pulse](https://github.com/user-attachments/assets/b599d720-7463-4aa7-8e78-9481ef8e8741)
 
-- fan_in
+- fan_in  
 ![fan_in](https://github.com/user-attachments/assets/2c39101f-38c9-41a3-b785-573b6ae3bf46)
 
-- hover_pop
+- hover_pop  
 ![hover_pop](https://github.com/user-attachments/assets/c0ce9d0a-abe2-4ab0-a472-4f4ba768de46)
 
-- barrel_roll
+- barrel_roll  
 ![barrel_roll](https://github.com/user-attachments/assets/17591920-f750-4932-a3d5-ec43932bf247)
 
 </details>
