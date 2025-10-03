@@ -1,19 +1,25 @@
 # Content
+
 Regarding the mod’s content, so far it includes the following frames (overlays):
 
-- amber_frame.png
-- amethyst_frame.png
-- angelical_frame.png
-- battle_frame.png
-- demonic_frame.png
-- diamond_frame.png
-- emerald_frame.png
-- fire_frame.png
-- frost_frame.png
-- futuristic_frame.png
-- king_frame.png
-- silver_frame.png
-- steampunk_frame.png
+<details>
+<summary>Click here to show frames</summary>
+
+- amber_frame.png  
+- amethyst_frame.png  
+- angelical_frame.png  
+- battle_frame.png  
+- demonic_frame.png  
+- diamond_frame.png  
+- emerald_frame.png  
+- fire_frame.png  
+- frost_frame.png  
+- futuristic_frame.png  
+- king_frame.png  
+- silver_frame.png  
+- steampunk_frame.png  
+
+</details>
 
 ---
 ## 1. JSON examples (custom_frames.json) for specific cases
