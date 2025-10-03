@@ -10,7 +10,7 @@ Below is a step-by-step explanation of how to design them.
 You can use **any existing modid** for your custom frames.
 
 - **Modpack developers / casual players**  
-  Create a texture pack with the modid `tooltipoverhaul`. Inside it, add the texture files wherever you want, for example: `assets/`<modid>`/textures/overlay/...`
+  Create a texture pack with the modid `tooltipoverhaul`. Inside it, add the texture files wherever you want, for example: `assets/_<modid>_/textures/overlay/...`
 
 - **Mod developers**  
 Create the same file inside your own mod’s assets folder using your modid. This way you can add custom frames specifically for your items.
