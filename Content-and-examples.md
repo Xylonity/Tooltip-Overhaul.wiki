@@ -9,8 +9,7 @@ Regarding the mod’s content, so far it includes the following:
 <img width="264" height="264" alt="amber_frame" src="https://github.com/user-attachments/assets/4ddec126-8840-4d0f-b676-e8ccbfa74a11" />
 
 - amethyst_frame.png
-<img width="132" height="132" alt="amethyst_frame" src="https://github.com/user-attachments/assets/64ec376f-2a21-4c3d-a255-c6b95f35f1e3" />
-
+<img src="https://github.com/user-attachments/assets/64ec376f-2a21-4c3d-a255-c6b95f35f1e3" alt="amethyst_frame" width="396" height="396" style="image-rendering: pixelated;" />
 - angelical_frame.png  
 <img width="132" height="132" alt="angelical_frame" src="https://github.com/user-attachments/assets/582a6765-9a83-465c-98b3-e878e92b7a72" />
 
