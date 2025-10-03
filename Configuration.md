@@ -103,15 +103,15 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
       // Options: "left", "middle", "right". Default: middle.
       "ratingAlignment": "middle",
 
-      // Additional offset for the title (X/Y axes).
+      // Additional offset for the title (Horizontal/Vertical axes).
       "titlePositionX": 0,
       "titlePositionY": 0,
 
-      // Additional offset for the rating (X/Y axes).
+      // Additional offset for the rating (Horizontal/Vertical axes).
       "ratingPositionX": 0,
       "ratingPositionY": 0,
 
-      // Additional offset for the tooltip description (X/Y axes).
+      // Additional offset for the tooltip description (Horizontal/Vertical axes).
       "tooltipDescriptionPositionX": 0,
       "tooltipDescriptionPositionY": 0,
 
@@ -134,7 +134,7 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
       // fan_in, hover_pop, barrel_roll.
       "iconAppearAnimation": "skew",
 
-      // Additional offset for the secondary panel (X/Y axes).
+      // Additional offset for the secondary panel (Horizontal/Vertical axes).
       "secondPanelX": 0,
       "secondPanelY": 0,
 
