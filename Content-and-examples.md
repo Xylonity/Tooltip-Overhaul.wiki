@@ -65,52 +65,52 @@ Regarding the mod’s content, so far it includes the following:
 <summary>Click here to show the icon appear animations</summary>
 
 - zoom
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/0d89756c-d702-4f86-b2c6-56cbf4c2e831" />
+![zoom](https://github.com/user-attachments/assets/50ea5b34-fd2e-4386-9777-a0c7fd9716f7)
 
 - rotate
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/03a29d37-a442-4793-a00d-c1bfcbfc9dd0" />
+![rotate](https://github.com/user-attachments/assets/a03a78a3-2432-4391-9eef-a5fc024d06d5)
 
 - rotate_fast
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e206a9f9-d5d4-4a87-81eb-d8543b871c1d" />
+![rotate_fast](https://github.com/user-attachments/assets/f50651dd-1d90-46cb-b46a-67a1a0a5bd70)
 
 - rotate_zoom
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/99cbd5ba-cda6-4900-bf9f-178f2fb886d6" />
+![rotate_zoom](https://github.com/user-attachments/assets/4f037057-a4f1-429f-ad58-47ecf040204e)
 
 - zoom_snap
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/36343c90-da40-422e-a675-a1ae9ea10abd" />
+![zoom_snap](https://github.com/user-attachments/assets/b0feca31-315c-4281-bcbd-4c2400914c25)
 
 - skew
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/b8d4fc13-ba5c-4adf-be17-159edcfbdb04" />
+![skew](https://github.com/user-attachments/assets/a513e08b-03b6-404f-913a-45e97b47f565)
 
 - vibration
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/165486d1-0d56-4dcf-924e-8a22be79ede4" />
+![vibration](https://github.com/user-attachments/assets/122d3092-9af8-457f-978e-53372d7dd70e)
 
 - tilt_wave
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/3aa9342e-e925-4180-93d5-25bb2f305187" />
+![tilt_wave](https://github.com/user-attachments/assets/ee440be8-5621-4f03-acc8-c63fc3d4e695)
 
 - flip
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/8300a737-e47b-43cd-950f-e10d9b625285" />
+![flip](https://github.com/user-attachments/assets/c61db454-60b3-478e-8c50-a0740904f149)
 
 - pendulum
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e902e217-2dac-478b-a71c-e471046360c6" />
+![pendulum](https://github.com/user-attachments/assets/478b932d-fd39-433c-a17f-e41c299d81a3)
 
 - bounce
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/4d7214e1-7af7-47d6-a6da-f6aaf64c7c73" />
+![bounce](https://github.com/user-attachments/assets/3de95382-e3cd-46fa-ade
 
 - go_down
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/c957970a-9c5b-4ea8-b7f7-26cac46c5165" />
+![go_down](https://github.com/user-attachments/assets/71f2e947-514b-4726-9433-336ce72ee5a7)
 
 - pulse
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/6d79cffd-38a7-4503-ad69-e8294bf2ecd9" />
+![pulse](https://github.com/user-attachments/assets/b599d720-7463-4aa7-8e78-9481ef8e8741)
 
 - fan_in
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/51725765-9860-4e0a-b0e1-1b6a6d0954e8" />
+![fan_in](https://github.com/user-attachments/assets/2c39101f-38c9-41a3-b785-573b6ae3bf46)
 
 - hover_pop
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/def85ea8-105c-47a9-ab1e-c2048491b417" />
+![hover_pop](https://github.com/user-attachments/assets/c0ce9d0a-abe2-4ab0-a472-4f4ba768de46)
 
 - barrel_roll
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/26f62787-cb58-4de6-a95f-ee9be65d2d04" />
+![barrel_roll](https://github.com/user-attachments/assets/17591920-f750-4932-a3d5-ec43932bf247)
 
 </details>
 
