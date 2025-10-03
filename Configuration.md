@@ -33,16 +33,18 @@ config/tooltipoverhaul/custom_frames.json
 assets/`<modid>`/tooltipoverhaul/custom_frames.json
 
 Replace `<modid>` with the modid you want. Personally, I recommend keeping things organized, since you can use any _existing_ modid you want.
-+ If you’re a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/<modid>/tooltipoverhaul_, where _<modid>_ is the mod of your choice, with as many custom frames as you want.
-+ If you’re a **mod developer**, you can create that file under **your own modid** and add custom frames to any of your items you want.  
++ If you’re a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much custom frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/`<modid>`/tooltipoverhaul_, where `<modid>` is the mod of your choice, with as many custom frames as you want.
++ If you’re a **mod developer**, you can create that file under **your own modid** (for example, _resources/assets/biomancy/tooltipoverhaul/custom_frames.json_) and add custom frames to any of the items you want.
   
 Any mod or resource pack can add compatibility without needing Tooltip Overhaul as a dependency.
 
-> **Note:** JSON does not support comments. If you copy an example that contains `//` or `/* */`, remove them before using.
+> **Note:** Only in this mod **(Tooltip Overhaul)**, the `custom_frames.json` file has been moved from the internal assets folder to the **config** folder, so that anyone can modify specific frames without the need of creating a texture pack. If you're a mod developer, you must create the file inside your internal `assets` folder, as specified above.
 
 ---
 
 ## 3. JSON Structure
+
+> **Note:** JSON does not support comments. If you copy an example that contains `//` or `/* */`, remove them before using.
 
 ```json
 {
