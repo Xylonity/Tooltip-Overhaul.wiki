@@ -66,7 +66,7 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
   // unless manually specified. Every configuration entry has a default value, so you don’t need to list them all
   //
   "frames": [
-{
+    {
       // Texture path for the tooltip overlay.
       // Default: none.
       "texture": "tooltipoverhaul:textures/overlay/default_frame.png",
@@ -191,3 +191,42 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
   ]
 }
 ```
+
+### Configuration entries (quick reference)
+
+* texture
+* items
+* tags
+* namespace
+* itemRating
+* colorItemRating
+* titleAlignment
+* ratingAlignment
+* titlePositionX
+* titlePositionY
+* ratingPositionX
+* ratingPositionY
+* tooltipDescriptionPositionX
+* tooltipDescriptionPositionY
+* mainPanelPaddingX
+* mainPanelPaddingY
+* backgroundColor
+* iconSize
+* iconRotatingSpeed
+* iconAppearAnimation
+* secondPanelX
+* secondPanelY
+* secondPanelRendererSize
+* secondPanelRendererSpeed
+* dividerLineColor
+* iconBackgroundType
+* borderType
+* gradientType
+* gradientColors
+* specialEffect
+* showSecondPanel
+* showRating
+* disableIcon
+* disableScrolling
+* disableDividerLine
+* disableTooltip
