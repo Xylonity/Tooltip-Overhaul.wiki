@@ -242,10 +242,3 @@ JSON to apply two different bordes and effects to different items
   ]
 }
 ```
-
----
-## 2. Video examples of the effects and frames
-
-![2025-08-18 18-31-27](https://github.com/user-attachments/assets/9488e1cb-14de-47c0-abeb-c539113d934f)
-![2025-08-18 18-19-54](https://github.com/user-attachments/assets/7d4a3c4b-51be-496b-8c00-9b6b30369cc5)
-![2025-08-18 18-19-23 (1)](https://github.com/user-attachments/assets/6b4616f6-ec35-4925-aaf7-67e6b787d403)
