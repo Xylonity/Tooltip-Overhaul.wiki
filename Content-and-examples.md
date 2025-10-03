@@ -6,6 +6,8 @@ Regarding the mod’s content, so far it includes the following:
 <summary>Click here to show the frame overlays</summary>
 
 - amber_frame.png
+<img width="132" height="132" alt="amber_frame" src="https://github.com/user-attachments/assets/4ddec126-8840-4d0f-b676-e8ccbfa74a11" />
+
 - amethyst_frame.png
 - angelical_frame.png  
 - battle_frame.png  
