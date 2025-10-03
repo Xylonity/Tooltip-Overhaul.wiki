@@ -30,7 +30,7 @@ This allows you to target specific items, tags or modids (namespaces) and custom
 config/tooltipoverhaul/custom_frames.json
 
 **Path of custom_frames.json inside a resource pack or a mod per se**  
-assets/<modid>/tooltipoverhaul/custom_frames.json
+assets/`<modid>`/tooltipoverhaul/custom_frames.json
 
 Replace `<modid>` with the modid you want. Personally, I recommend keeping things organized, since you can use any _existing_ modid you want.
 + If you’re a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/<modid>/tooltipoverhaul_, where _<modid>_ is the mod of your choice, with as many custom frames as you want.
