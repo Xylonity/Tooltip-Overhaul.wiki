@@ -7,23 +7,58 @@ Regarding the mod’s content, so far it includes the following:
 
 - amber_frame.png
 <img width="132" height="132" alt="amber_frame" src="https://github.com/user-attachments/assets/4ddec126-8840-4d0f-b676-e8ccbfa74a11" />
+
 - amethyst_frame.png
+<img width="132" height="132" alt="amethyst_frame" src="https://github.com/user-attachments/assets/64ec376f-2a21-4c3d-a255-c6b95f35f1e3" />
+
 - angelical_frame.png  
+<img width="132" height="132" alt="angelical_frame" src="https://github.com/user-attachments/assets/582a6765-9a83-465c-98b3-e878e92b7a72" />
+
 - battle_frame.png  
+<img width="132" height="132" alt="battle_frame" src="https://github.com/user-attachments/assets/1663e819-d6f3-4d49-a089-690f49ed275d" />
+
 - cataclysm_frame.png
+<img width="132" height="132" alt="cataclysm_frame" src="https://github.com/user-attachments/assets/a1efe997-7dba-4805-9c5e-1c7f2b655ba0" />
+
 - demonic_frame.png  
+<img width="132" height="1848" alt="demonic_frame" src="https://github.com/user-attachments/assets/f4d34fce-bc5d-4c4e-a875-fc362600cbe8" />
+
 - diamond_frame.png  
+<img width="132" height="132" alt="diamond_frame" src="https://github.com/user-attachments/assets/b15a66bd-c580-429b-8189-5311d8493411" />
+
 - emerald_frame.png  
+<img width="132" height="132" alt="emerald_frame" src="https://github.com/user-attachments/assets/24435360-37f5-4fd3-aa8a-86f16615406a" />
+
 - fire_frame.png  
+<img width="132" height="1320" alt="fire_frame" src="https://github.com/user-attachments/assets/0fbe7418-29ae-4576-b19f-9fb3b3d0b092" />
+
 - flower_frame.png
+<img width="132" height="132" alt="flower_frame" src="https://github.com/user-attachments/assets/fc73fd00-8fd9-476a-9cb5-bbd456c6cf4f" />
+
 - frost_frame.png  
+<img width="132" height="132" alt="frost_frame" src="https://github.com/user-attachments/assets/0a1ab6f3-c2b0-4c70-915d-333469cba12c" />
+
 - futuristic_frame.png  
+<img width="132" height="132" alt="futuristic_frame" src="https://github.com/user-attachments/assets/bf276edd-e7f2-416c-89bc-7f64a7c9ef8e" />
+
 - gear_frame.png
+<img width="132" height="132" alt="gear_frame" src="https://github.com/user-attachments/assets/6078bb82-f796-4c0e-8a37-ce4c9216edbc" />
+
 - guns_and_wires.png
+<img width="132" height="132" alt="guns_and_wires" src="https://github.com/user-attachments/assets/1dbd0782-a693-4f58-a08f-b17751cd734c" />
+
 - king_frame.png  
+<img width="132" height="132" alt="king_frame" src="https://github.com/user-attachments/assets/0792fc66-afe0-4065-80da-64500afadce7" />
+
 - silver_frame.png  
+<img width="132" height="132" alt="silver_frame" src="https://github.com/user-attachments/assets/1c809642-4dc8-46d0-94ae-5f423642eb97" />
+
 - steampunk_frame.png  
+<img width="132" height="1320" alt="steampunk_frame" src="https://github.com/user-attachments/assets/9c0f0692-e631-4af0-a94d-c04b929c4597" />
+
 - zombie_brain_frame.png
+<img width="132" height="132" alt="zombie_brain_frame" src="https://github.com/user-attachments/assets/0e51a6f3-9349-44fd-86e4-68e5872f7fc8" />
+
 
 </details>
 
