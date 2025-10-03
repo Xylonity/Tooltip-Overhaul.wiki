@@ -9,8 +9,8 @@ Inside, you’ll find detailed explanations on:
 - Configuring **specific items** with special effects
 - Adding **custom overlays** and unique visual styles  
 
-Everything is explained thoroughly so you can get the most out of Tooltip Overhaul.
+Everything is explained throughly so you can get the most out of Tooltip Overhaul.
 
 <br><br>
 
-_Every tooltip, clearer and cleaner_
+_Every tooltip, more modern, sharper, cleaner._
