@@ -21,7 +21,7 @@ Regarding the mod’s content, so far it includes the following:
 <img width="396" height="396" alt="cataclysm_frame" src="https://github.com/user-attachments/assets/bc25974d-e331-4de9-aef0-eb879d422aa7" />
 
 - demonic_frame.png  
-![ezgif-19a9dd8efa77e0](https://github.com/user-attachments/assets/0f082bd8-ce7a-402c-8e33-111683d03f7e)
+<img width="396" height="396" alt="demonic_frame" src="https://github.com/user-attachments/assets/0f082bd8-ce7a-402c-8e33-111683d03f7e" />
 
 - diamond_frame.png  
 <img width="396" height="396" alt="diamond_frame" src="https://github.com/user-attachments/assets/ff6996f9-036f-4314-b66e-3cf0f0e27b15" />
@@ -54,7 +54,7 @@ Regarding the mod’s content, so far it includes the following:
 <img width="396" height="396" alt="silver_frame (1)" src="https://github.com/user-attachments/assets/2d45afbe-bddd-4fd3-af13-2544b5ede2c8" />
 
 - steampunk_frame.png  
-![ezgif-1bf08c0865028e](https://github.com/user-attachments/assets/1d1e0e47-dafe-4fef-b1e8-3e793a830c72)
+<img width="396" height="396" alt="steampunk_frame" src="https://github.com/user-attachments/assets/1d1e0e47-dafe-4fef-b1e8-3e793a830c72" />
 
 - zombie_brain_frame.png
 <img width="396" height="396" alt="zombie_brain_frame" src="https://github.com/user-attachments/assets/78a4f474-0156-4a50-8d77-5f783c2b06b6" />
