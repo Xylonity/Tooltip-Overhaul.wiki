@@ -130,22 +130,27 @@ Regarding the mod’s content, so far it includes the following:
 </details>
 
 <details>
-<summary>Click here to show the effects</summary>
+<summary>Click here to show the tooltip effects</summary>
 
 - metal_shining  
 <img src="https://github.com/user-attachments/assets/47c95425-ef36-41ec-8c59-ae2e62af80ae" alt="metal_shining" width="400" />
 
+
 - rim_light  
 <img src="https://github.com/user-attachments/assets/04f1a70e-08c1-4948-abe4-995af46b27ee" alt="rim_light" width="400" />
+
 
 - ripples  
 <img src="https://github.com/user-attachments/assets/4ac79a40-de63-4901-9a14-f1a436ea7396" alt="ripples" width="400" />
 
+
 - sonar  
 <img src="https://github.com/user-attachments/assets/491d3c2c-a3e5-4b55-b1e2-084220637a97" alt="sonar" width="400" />
 
+
 - stars  
 <img src="https://github.com/user-attachments/assets/f7e8a97d-3f37-41d0-8d48-4e490e65f775" alt="stars" width="400" />
+
 
 - cinder  
 <img src="https://github.com/user-attachments/assets/d47effb9-058c-467c-b44f-540ef7acf8e7" alt="cinder" width="400" />
