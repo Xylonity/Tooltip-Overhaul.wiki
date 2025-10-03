@@ -31,6 +31,7 @@ To design a simple overlay:
 
 Example template:  
 <img width="396" height="396" alt="templateexample" src="https://github.com/user-attachments/assets/2d05c97b-37fc-45e5-a43f-f043dac83ffd" />
+<img width="132" height="132" alt="templateexample2" src="https://github.com/user-attachments/assets/2d05c97b-37fc-45e5-a43f-f043dac83ffd" />
 
 To clarify:
 
