@@ -39,7 +39,7 @@ Replace `<modid>` with the modid you want. Personally, I recommend keeping thing
 + If you’re a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much custom frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/`<modid>`/tooltipoverhaul_, where `<modid>` is the mod of your choice, with as many custom frames as you want.
 + If you’re a **mod developer**, you can create that file under **your own modid** (for example, _resources/assets/biomancy/tooltipoverhaul/custom_frames.json_) and add custom frames to any of the items you want.
   
-Any mod or resource pack can add compatibility without needing Tooltip Overhaul as a dependency.
+Any mod or texture pack can add compatibility without needing Tooltip Overhaul as a dependency.
 
 > **Note:** Only in this mod **(Tooltip Overhaul)**, the `custom_frames.json` file has been moved from the internal assets folder to the **config** folder, so that anyone can modify specific frames without the need of creating a texture pack. If you're a mod developer, you must create the file inside your internal `assets` folder, as specified above.
 
@@ -57,9 +57,7 @@ Any mod or resource pack can add compatibility without needing Tooltip Overhaul 
   // author: xylonity
   //
   // This (custom_frames.json) file is the main file where you can configure custom tooltips, either via a
-  // resource pack or a mod per se. The default path must be exactly:
-  //
-  // resources/assets/<modid>/tooltipoverhaul/custom_frames.json
+  // resource pack or a mod per se.
   //
   // This is a highly configurable mod, allowing the player to specify frames (animated or not), different
   // frame types, effects, and more. Below you’ll find all possible configurations, whether for specific
@@ -68,64 +66,117 @@ Any mod or resource pack can add compatibility without needing Tooltip Overhaul 
   // unless manually specified. Every configuration entry has a default value, so you don’t need to list them all
   //
   "frames": [
-    {
-      // Specifies the texture path for the tooltip overlay used by the custom tooltip. Default is none.
+{
+      // Texture path for the tooltip overlay.
+      // Default: none.
       "texture": "tooltipoverhaul:textures/overlay/default_frame.png",
 
-      // Specific items that use this custom tooltip (items/blocks/etc.)
+      // Specific items that use this custom tooltip.
       "items": [
         "minecraft:netherite_sword",
         "minecraft:gray_wool",
         "minecraft:golden_apple"
       ],
 
-      // Item tags that use this custom tooltip
+      // Item tags that use this custom tooltip.
       "tags": [
         "minecraft:axes"
       ],
 
-      // Below the item name, there is a qualifier that by default shows its rarity.
-      // You can change this word/phrase here to anything you like. You can either
-      // write a literal, or if the name starts with:
-      //
-      //"tooltipoverhaul.key" (for example "tooltipoverhaul.key.testingmod.testing_gun_rating),
-      //
-      // you can provide translations in any mod’s language files (en_us, es_es, etc.)
-      // Defaults to the item rarity name
+      // Namespace (modid) that this configuration applies to.
+      // All items within the specified namespace will use this custom tooltip.
+      "namespace": "biomancy",
+
+      // Text displayed under the item name (defaults to the item rarity).
+      // Can be a literal string or a translatable key (e.g., "tooltipoverhaul.key.my_mod.my_item_rating").
       "itemRating": "Guacamole",
 
-      // Color for the text in "itemRating". 
-      // Defaults to the base rarity color
+      // Text color for the itemRating.
+      // Default: rarity color.
       "colorItemRating": 0xFFFFFF,
 
-      // Internal border type for the custom tooltip: glint, gradient, static (monochromatic), auto_glint, auto_gradient 
-      // and auto_static. The "auto" ones use an algorithm to predict the aproximated color WHEN using a custom overlay,
-      // ergo a texture must be specified for these options to work.
-      // Defaults to gradient.
+      // Alignment of the tooltip title (item name).
+      // Options: "left", "middle", "right". Default: left.
+      "titleAlignment": "left",
+
+      // Alignment of the item rating (qualifier under the item name).
+      // Options: "left", "middle", "right". Default: middle.
+      "ratingAlignment": "middle",
+
+      // Additional offset for the title (X/Y axes).
+      "titlePositionX": 0,
+      "titlePositionY": 0,
+
+      // Additional offset for the rating (X/Y axes).
+      "ratingPositionX": 0,
+      "ratingPositionY": 0,
+
+      // Additional offset for the tooltip description (X/Y axes).
+      "tooltipDescriptionPositionX": 0,
+      "tooltipDescriptionPositionY": 0,
+
+      // Horizontal and vertical padding for the main tooltip panel.
+      "mainPanelPaddingX": 4,
+      "mainPanelPaddingY": 2,
+
+      // Background color of the tooltip.
+      "backgroundColor": 0xF0010110,
+
+      // Scale of the main item icon (the hovered 3D item).
+      "iconSize": 1.5,
+
+      // Rotation speed of the main item icon.
+      "iconRotatingSpeed": 1.1,
+
+      // Appearance animation of the main item icon.
+      // Options: zoom, rotate, rotate_fast, rotate_zoom, zoom_snap, skew,
+      // vibration, tilt_wave, flip, pendulum, bounce, go_down, pulse,
+      // fan_in, hover_pop, barrel_roll.
+      "iconAppearAnimation": "skew",
+
+      // Additional offset for the secondary panel (X/Y axes).
+      "secondPanelX": 0,
+      "secondPanelY": 0,
+
+      // Scale and rotation speed of the 3D renderer in the secondary panel.
+      "secondPanelRendererSize": 1.1,
+      "secondPanelRendererSpeed": 1.25,
+
+      // Color of the divider line.
+      // Options: "match_inner_frame_color", "match_item_name_color", or hex ARGB color (e.g., 0xA0EFEFEF).
+      "dividerLineColor": "match_inner_frame_color",
+
+      // Background style for the item icon.
+      // Options: focus, void, slot, slot_border.
+      "iconBackgroundType": "slot_border",
+
+      // Internal border type of the tooltip frame.
+      // Options: glint, gradient, static, auto_glint, auto_gradient, auto_static.
       "borderType": "static",
 
-      // Color palette for the inner border. Options include: common, uncommon,
-      // rare, epic, legendary, chaos, and custom. To use a custom color sequence,
-      // set this to "custom". To use the auto borderTypes, set this to "custom".
-      // Defaults to common.
-      "gradientType": "",
+      // Border gradient palette. Options: common, uncommon, rare, epic,
+      // legendary, chaos, custom. Use "custom" to define your own colors.
+      "gradientType": "custom",
 
-      // When "gradientType" is "custom", specify three colors (in order) to
-      // create a gradient. This only applies to "glint" and "gradient" borderTypes.
-      // As for "static" (a single color), only the first color is used. Defaults to
-      // pure white. You can also include alpha, since these are ARGB strings.
+      // Custom gradient colors (used if gradientType = "custom").
+      // For "static", only the first color is used.
       "gradientColors": [
         "#555555",
         "#5bfe5b",
         "#1bab1b"
       ],
 
-      // Special effect for the frame. Options are: metal_shining, ripples,
-      // stars, sonar, cinder, rim_light. Default is none.
+      // Special visual effect for the frame.
+      // Options: metal_shining, ripples, stars, sonar, cinder, rim_light. Default: none.
       "specialEffect": "stars",
 
-      // Whether to enable or disable custom tooltips for the specified items/tags
-      "disableTooltip": false,
+      // Toggleable features:
+      "showSecondPanel": true,        // Show or hide the secondary panel.
+      "showRating": true,             // Show or hide the rating text.
+      "disableIcon": false,           // Hide the main item icon.
+      "disableScrolling": true,       // Disable tooltip scrolling.
+      "disableDividerLine": true,     // Hide the divider line.
+      "disableTooltip": false         // Disable this custom tooltip entirely.
     },
     {
       "texture": "...",
