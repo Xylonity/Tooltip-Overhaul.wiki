@@ -95,7 +95,7 @@ Regarding the mod’s content, so far it includes the following:
 <img src="https://github.com/user-attachments/assets/478b932d-fd39-433c-a17f-e41c299d81a3" alt="pendulum" width="400" />
 
 - bounce  
-<img src="https://github.com/user-attachments/assets/3de95382-e3cd-46fa-ade" alt="bounce" width="400" />
+<img src="https://github.com/user-attachments/assets/d672beeb-5b7b-49b0-ab28-ad6fa4f3f14a" alt="bounce" width="400" />
 
 - go_down  
 <img src="https://github.com/user-attachments/assets/71f2e947-514b-4726-9433-336ce72ee5a7" alt="go_down" width="400" />
