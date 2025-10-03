@@ -59,6 +59,58 @@ Regarding the mod’s content, so far it includes the following:
 - zombie_brain_frame.png  
 <img width="264" height="264" alt="zombie_brain_frame" src="https://github.com/user-attachments/assets/78a4f474-0156-4a50-8d77-5f783c2b06b6" />
 
+</details>
+
+<details>
+<summary>Click here to show the icon appear animations</summary>
+
+- zoom
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/0d89756c-d702-4f86-b2c6-56cbf4c2e831" />
+
+- rotate
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/03a29d37-a442-4793-a00d-c1bfcbfc9dd0" />
+
+- rotate_fast
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e206a9f9-d5d4-4a87-81eb-d8543b871c1d" />
+
+- rotate_zoom
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/99cbd5ba-cda6-4900-bf9f-178f2fb886d6" />
+
+- zoom_snap
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/36343c90-da40-422e-a675-a1ae9ea10abd" />
+
+- skew
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/b8d4fc13-ba5c-4adf-be17-159edcfbdb04" />
+
+- vibration
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/165486d1-0d56-4dcf-924e-8a22be79ede4" />
+
+- tilt_wave
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/3aa9342e-e925-4180-93d5-25bb2f305187" />
+
+- flip
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/8300a737-e47b-43cd-950f-e10d9b625285" />
+
+- pendulum
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e902e217-2dac-478b-a71c-e471046360c6" />
+
+- bounce
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/4d7214e1-7af7-47d6-a6da-f6aaf64c7c73" />
+
+- go_down
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/c957970a-9c5b-4ea8-b7f7-26cac46c5165" />
+
+- pulse
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/6d79cffd-38a7-4503-ad69-e8294bf2ecd9" />
+
+- fan_in
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/51725765-9860-4e0a-b0e1-1b6a6d0954e8" />
+
+- hover_pop
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/def85ea8-105c-47a9-ab1e-c2048491b417" />
+
+- barrel_roll
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/26f62787-cb58-4de6-a95f-ee9be65d2d04" />
 
 </details>
 
