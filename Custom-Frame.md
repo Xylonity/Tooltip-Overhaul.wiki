@@ -8,7 +8,9 @@ Below is a step-by-step explanation of how to design them.
 ## 1. File placement and modid usage
 
 You can use **any existing modid** for your custom frames. Create a texture pack with the modid `tooltipoverhaul`. Inside it, add the texture files wherever you want, for example: `assets/_<modid>_/textures/overlay/...`. 
+
 Let's suppose we dragged a frame overlay inside `assets/biomancy/textures/overlay/testing_frame.png` in our texture pack. To use it, in your _custom_frames.json_, just call the texture this way:
+
  _"texture": "biomancy:textures/overlay/testing_frame.png"_
 
 ---
