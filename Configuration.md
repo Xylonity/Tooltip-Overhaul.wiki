@@ -27,7 +27,7 @@ If an item has a custom frame (as defined below), the configuration of that cust
 
 ## 2. Per-item / Per-tag / Per-namespace Configuration
 
-This allows you to target specific items, tags or modids (namespaces) and customize their tooltip’s appearance, using a file called `custom_frames.json`.
+This allows you to target specific items, tags or modids (namespaces) and customize their tooltip's appearance, using a file called `custom_frames.json`.
 
 **Path of custom_frames.json from Tooltip Overhaul**  
 config/tooltipoverhaul/custom_frames.json
@@ -36,8 +36,8 @@ config/tooltipoverhaul/custom_frames.json
 assets/`<modid>`/tooltipoverhaul/custom_frames.json
 
 Replace `<modid>` with the modid you want. Personally, I recommend keeping things organized, since you can use any _existing_ modid you want.
-+ If you’re a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much custom frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/`<modid>`/tooltipoverhaul_, where `<modid>` is the mod of your choice, with as many custom frames as you want.
-+ If you’re a **mod developer**, you can create that file under **your own modid** (for example, _resources/assets/biomancy/tooltipoverhaul/custom_frames.json_) and add custom frames to any of the items you want.
++ If you're a **modpack developer** or a **casual player**, you can modify the _custom_frames.json_ file inside the config/tooltipoverhaul folder, and add as much custom frames as you want, or you can either create a texture pack and add the _custom_frames.json_ file under the path _assets/`<modid>`/tooltipoverhaul_, where `<modid>` is the mod of your choice, with as many custom frames as you want.
++ If you're a **mod developer**, you can create that file under **your own modid** (for example, _resources/assets/biomancy/tooltipoverhaul/custom_frames.json_) and add custom frames to any of the items you want.
   
 Any mod or texture pack can add compatibility without needing Tooltip Overhaul as a dependency.
 
@@ -60,15 +60,15 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
   // resource pack or a mod per se.
   //
   // This is a highly configurable mod, allowing the player to specify frames (animated or not), different
-  // frame types, effects, and more. Below you’ll find all possible configurations, whether for specific
+  // frame types, effects, and more. Below you'll find all possible configurations, whether for specific
   // items or for tags covering multiple items. For global configurations, edit the file at
-  // config/bettertooltips.toml, since this JSON is only for specific decorations and won’t affect all items
-  // unless manually specified. Every configuration entry has a default value, so you don’t need to list them all
+  // config/bettertooltips.toml, since this JSON is only for specific decorations and won't affect all items
+  // unless manually specified. Every configuration entry has a default value, so you don't need to list them all
   //
   "frames": [
     {
       // Texture path for the tooltip overlay.
-      // Default: none.
+      // Default: none (falls back to global frame overlay).
       "texture": "tooltipoverhaul:textures/overlay/default_frame.png",
 
       // Specific items that use this custom tooltip.
@@ -85,6 +85,7 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
 
       // Namespace (modid) that this configuration applies to.
       // All items within the specified namespace will use this custom tooltip.
+      // Use "*" or "all" to match every item.
       "namespace": "biomancy",
 
       // Text displayed under the item name (defaults to the item rarity).
@@ -93,7 +94,7 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
 
       // Text color for the itemRating.
       // Default: rarity color.
-      "colorItemRating": 0xFFFFFF,
+      "colorItemRating": "0xFFFFFF",
 
       // Alignment of the tooltip title (item name).
       // Options: "left", "middle", "right". Default: left.
@@ -103,27 +104,16 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
       // Options: "left", "middle", "right". Default: middle.
       "ratingAlignment": "middle",
 
-      // Additional offset for the title (Horizontal/Vertical axes).
-      "titlePositionX": 0,
-      "titlePositionY": 0,
-
-      // Additional offset for the rating (Horizontal/Vertical axes).
-      "ratingPositionX": 0,
-      "ratingPositionY": 0,
-
-      // Additional offset for the tooltip description (Horizontal/Vertical axes).
-      "tooltipDescriptionPositionX": 0,
-      "tooltipDescriptionPositionY": 0,
+      // Additional offset for the entire tooltip position (Horizontal/Vertical axes).
+      "tooltipPositionX": 0,
+      "tooltipPositionY": 0,
 
       // Horizontal and vertical padding for the main tooltip panel.
       "mainPanelPaddingX": 4,
       "mainPanelPaddingY": 2,
 
-      // Background color of the tooltip.
-      "backgroundColor": 0xF0010110,
-
-      // Scale of the main item icon (the hovered 3D item).
-      "iconSize": 1.5,
+      // Background color of the tooltip (ARGB hex).
+      "backgroundColor": "0xF0010110",
 
       // Rotation speed of the main item icon.
       "iconRotatingSpeed": 1.1,
@@ -138,16 +128,29 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
       "secondPanelX": 0,
       "secondPanelY": 0,
 
-      // Scale and rotation speed of the 3D renderer in the secondary panel.
-      "secondPanelRendererSize": 1.1,
+      // Size of the secondary panel (Horizontal/Vertical axes).
+      "secondPanelSizeX": 0,
+      "secondPanelSizeY": 0,
+
+      // Rotation speed of the 3D renderer in the secondary panel.
       "secondPanelRendererSpeed": 1.25,
 
       // Color of the divider line.
-      // Options: "match_inner_frame_color", "match_item_name_color", or hex ARGB color (e.g., 0xA0EFEFEF).
+      // Options: "match_inner_frame_color", "match_item_name_color", or hex ARGB color (e.g., "0xA0EFEFEF").
       "dividerLineColor": "match_inner_frame_color",
 
+      // Type of the divider line.
+      // Options: gradient, static, linear.
+      "dividerLineType": "gradient",
+
+      // Top padding of the divider line (in pixels).
+      "dividerLineTopPadding": 0,
+
+      // Bottom padding of the divider line (in pixels).
+      "dividerLineBottomPadding": 0,
+
       // Background style for the item icon.
-      // Options: focus, void, slot, slot_border.
+      // Options: focus, void, slot, slot_border, glow.
       "iconBackgroundType": "slot_border",
 
       // Internal border type of the tooltip frame.
@@ -166,13 +169,35 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
         "#1bab1b"
       ],
 
-      // Special visual effect for the frame.
-      // Options: metal_shining, ripples, stars, sonar, cinder, rim_light. Default: none.
-      "specialEffect": "stars",
+      // Special visual effect for the frame. 
+      // Defaults to "none". Effects can be chained together.
+      // Options: cinder, echo, galaxy, magic_orbs, speed_lines, nebula, spiral, white_dust, metal_shining, rim_light, ripples, sonar, stars.
+      "specialEffect": "nebula, white_dust",
+
+      // Vignette entries for gradient overlays around the tooltip background. Each vignette must be written in parentheses in this exact order:
+      // "(type, position, color, radius, extraPositionX, extraPositionY)"
+      // You can define multiple vignettes. 
+      // type = vignette shape (options: circular, hole). position = anchor on the tooltip (middle, top_middle, bottom_middle, right, top_right, 
+      // bottom_right, left, top_left, bottom_left). color = ARGB hex in #AARRGGBB. radius = relative size factor (e.g. radius 0.4). 
+      // extraPositionX / extraPositionY = additional pixel offset from the chosen position.
+      "vignettes": [
+        "(circular, top_left, #FF567823, 0.4, 0, 0)",
+        "(...)",
+        ...
+      ],
+
+      // Whether to use the player's skin model in the secondary panel preview (for armor items).
+      // Default: global config value.
+      "usePlayerSkinInPreview": false,
+
+      // Model to use in the preview panel.
+      // Default: global config value.
+      "previewPanelModel": "default",
 
       // Toggleable features:
       "showSecondPanel": true,        // Show or hide the secondary panel.
       "showRating": true,             // Show or hide the rating text.
+      "showShadow": true,             // Show or hide the tooltip shadow.
       "disableIcon": false,           // Hide the main item icon.
       "disableScrolling": true,       // Disable tooltip scrolling.
       "disableDividerLine": true,     // Hide the divider line.
@@ -202,30 +227,34 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
 * colorItemRating
 * titleAlignment
 * ratingAlignment
-* titlePositionX
-* titlePositionY
-* ratingPositionX
-* ratingPositionY
-* tooltipDescriptionPositionX
-* tooltipDescriptionPositionY
+* tooltipPositionX
+* tooltipPositionY
 * mainPanelPaddingX
 * mainPanelPaddingY
 * backgroundColor
-* iconSize
 * iconRotatingSpeed
 * iconAppearAnimation
 * secondPanelX
 * secondPanelY
-* secondPanelRendererSize
+* secondPanelSizeX
+* secondPanelSizeY
 * secondPanelRendererSpeed
 * dividerLineColor
+* dividerLineType
+* dividerLineTopPadding
+* dividerLineBottomPadding
 * iconBackgroundType
 * borderType
 * gradientType
 * gradientColors
+* particles
 * specialEffect
+* vignettes
+* usePlayerSkinInPreview
+* previewPanelModel
 * showSecondPanel
 * showRating
+* showShadow
 * disableIcon
 * disableScrolling
 * disableDividerLine
