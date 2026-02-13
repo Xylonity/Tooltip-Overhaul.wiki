@@ -169,43 +169,43 @@ Regarding the mod’s content, so far it includes the following:
 <summary>Click here to show the tooltip effects</summary>
 
 - metal_shining  
-<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/34b297e4-5718-44cc-9ac3-d4a39f6e0295" />
+<img width="800" height="450" alt="imagen" src="https://i.imgur.com/qFedqV8.gif" />
 
 - nebula
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/22b19b7c-6bd7-4bff-b185-f1257ab6676a" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_745e0555-e12a-43df-abfb-0f4b48e7af3a.gif" />
 
 - echo
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/c9ae9e36-c527-42b1-bcfb-1ef414894848" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_c9a01ea9-6960-479a-8bb2-cce21d559607.gif" />
 
 - speed_lines
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/3f575fe0-02aa-4b71-86d1-d8049d26ce15" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_14d36d67-1da3-4bcd-a606-196a7286913a.gif" />
 
 - white_dust
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/077db0e2-2753-4a69-97b1-05e5dcfb8604" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_85b3c1da-5800-4828-a267-092facdfad7c.gif" />
 
 - galaxy
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/1b2257d4-1557-457a-bc08-1d1931d0cfda" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_55e6c529-e55d-440a-a78b-9996fcc93731.gif" />
 
 - spiral
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/a83297e8-7ef3-486c-be24-0e59bf0748b6" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_0607039c-7936-4500-8753-89dde6b156df.gif" />
 
 - orbs
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/9a630f60-85e8-40e1-8723-135571c15ad2" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_1d08b434-77a6-4808-b0c8-32f06abe3ee7.gif" />
 
 - rim_light
-<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/5ab0e4c0-60d6-4f5a-a787-c9ffca8bebb1" />
+<img width="800" height="450" alt="imagen" src="https://i.imgur.com/o0gMIwU.gif" />
 
 - ripples
-<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/e1b68460-454b-47f1-b704-476deb42f6a2" />
+<img width="800" height="450" alt="imagen" src="https://i.imgur.com/FwumAw7.gif" />
 
 - sonar
-<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/e037f6fa-f7ea-4494-b516-80ce98e4df15" />
+<img width="800" height="450" alt="imagen" src="https://i.imgur.com/LRU7jVR.gif" />
 
 - stars
-<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/0da636cc-87f8-42c0-affc-d8ef2e80b9b1" />
+<img width="800" height="450" alt="imagen" src="https://i.imgur.com/wiTPtpy.gif" />
 
 - cinder
-<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/b05d2e2c-4f8e-4c1c-94fc-de4084a877e5" />
+<img width="800" height="450" alt="imagen" src="https://i.imgur.com/N1Yfe7n.gif" />
 
 </details>
 
@@ -213,10 +213,10 @@ Regarding the mod’s content, so far it includes the following:
 <summary>Click here to show the tooltip vignettes</summary>
 
 - circular
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/59a23a26-15d0-44d1-8b36-d51b319e0b38" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_0cba7784-f252-4ec4-9205-efb9963933a0.gif" />
 
 - hole
-<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/dbeeb22f-bcc2-4bf9-a66e-d396e18a3b3c" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_58beecac-0e05-43e8-aa29-4e367af662db.gif" />
 
 </details>
 
