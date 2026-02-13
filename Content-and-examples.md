@@ -169,7 +169,7 @@ Regarding the mod’s content, so far it includes the following:
 <summary>Click here to show the tooltip effects</summary>
 
 - metal_shining  
-<img width="800" height="450" alt="imagen" src="https://i.imgur.com/qFedqV8.gif" />
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/914613c0-38f5-4ae0-b687-e5e5c22a45c7" />
 
 - nebula
 <img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_745e0555-e12a-43df-abfb-0f4b48e7af3a.gif" />
@@ -193,19 +193,19 @@ Regarding the mod’s content, so far it includes the following:
 <img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_1d08b434-77a6-4808-b0c8-32f06abe3ee7.gif" />
 
 - rim_light
-<img width="800" height="450" alt="imagen" src="https://i.imgur.com/o0gMIwU.gif" />
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/40e64917-b57e-4990-8fd1-27683a68f9c5" />
 
 - ripples
-<img width="800" height="450" alt="imagen" src="https://i.imgur.com/FwumAw7.gif" />
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/5aa504bf-952a-41c0-888c-676e222f369a" />
 
 - sonar
-<img width="800" height="450" alt="imagen" src="https://i.imgur.com/LRU7jVR.gif" />
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/7c851406-e480-4779-9f0e-514c8ce87d95" />
 
 - stars
-<img width="800" height="450" alt="imagen" src="https://i.imgur.com/wiTPtpy.gif" />
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/92d817e6-9cc7-4b75-a614-64a6828ed3e3" />
 
 - cinder
-<img width="800" height="450" alt="imagen" src="https://i.imgur.com/N1Yfe7n.gif" />
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/9b4c0c5c-3d10-4c59-aa1c-4588d0f7d8a0" />
 
 </details>
 
