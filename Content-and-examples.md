@@ -59,6 +59,42 @@ Regarding the mod’s content, so far it includes the following:
 - zombie_brain_frame.png  
 <img width="264" height="264" alt="zombie_brain_frame" src="https://github.com/user-attachments/assets/78a4f474-0156-4a50-8d77-5f783c2b06b6" />
 
+- draconic_fire_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/c678ac88-cdb8-43f5-94e1-51d73e0d49c1" />
+
+- medieval_crossroads_frame.png 
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/042ae85a-7897-4b29-9c1c-f5e979a92b86" />
+
+- plasma_lamp_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/b94a38e3-00e1-4555-bf13-22b0c49c0d39" />
+
+- neon_fire_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/8ed76127-8f5f-4ea2-bac9-e8e8029d1acd" />
+
+- garden_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/c4a5bab8-405a-4911-8008-aa5447b8f8a9" />
+
+- construction_punk_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/fc60cd04-6b7c-47b6-9147-6429f31b6946" />
+
+- cavemen_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/d2f3f878-b5fa-4da9-82fc-6ffd77695d74" />
+
+- nuclear_alarm_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/7b5fc594-d898-4212-8f06-3018618e65b7" />
+
+- gummy_bear_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/15ca3f31-c8e8-4b26-b8d2-f9f243313523" />
+
+- greek_temple_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/8a266200-8322-48db-8af7-d924ba7c70ea" />
+
+- pure_alchemy_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/29b19def-0151-41d5-a60b-09b0a69c3037" />
+
+- skyland_frame.png
+<img width="264" height="264" alt="imagen" src="https://github.com/user-attachments/assets/430dad1f-a20d-435a-88ff-e4869024309f" />
+
 </details>
 
 <details>
@@ -133,29 +169,54 @@ Regarding the mod’s content, so far it includes the following:
 <summary>Click here to show the tooltip effects</summary>
 
 - metal_shining  
-<img src="https://github.com/user-attachments/assets/47c95425-ef36-41ec-8c59-ae2e62af80ae" alt="metal_shining" width="400" />
+<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/34b297e4-5718-44cc-9ac3-d4a39f6e0295" />
 
-  
-- rim_light  
-<img src="https://github.com/user-attachments/assets/04f1a70e-08c1-4948-abe4-995af46b27ee" alt="rim_light" width="400" />
+- nebula
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/22b19b7c-6bd7-4bff-b185-f1257ab6676a" />
 
-  
-- ripples  
-<img src="https://github.com/user-attachments/assets/4ac79a40-de63-4901-9a14-f1a436ea7396" alt="ripples" width="400" />
+- echo
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/c9ae9e36-c527-42b1-bcfb-1ef414894848" />
 
-  
-- sonar  
-<img src="https://github.com/user-attachments/assets/491d3c2c-a3e5-4b55-b1e2-084220637a97" alt="sonar" width="400" />
+- speed_lines
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/3f575fe0-02aa-4b71-86d1-d8049d26ce15" />
 
-  
-- stars  
-<img src="https://github.com/user-attachments/assets/f7e8a97d-3f37-41d0-8d48-4e490e65f775" alt="stars" width="400" />
+- white_dust
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/077db0e2-2753-4a69-97b1-05e5dcfb8604" />
 
-  
-- cinder  
-<img src="https://github.com/user-attachments/assets/d47effb9-058c-467c-b44f-540ef7acf8e7" alt="cinder" width="400" />
+- galaxy
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/1b2257d4-1557-457a-bc08-1d1931d0cfda" />
 
+- spiral
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/a83297e8-7ef3-486c-be24-0e59bf0748b6" />
 
+- orbs
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/9a630f60-85e8-40e1-8723-135571c15ad2" />
+
+- rim_light
+<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/5ab0e4c0-60d6-4f5a-a787-c9ffca8bebb1" />
+
+- ripples
+<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/e1b68460-454b-47f1-b704-476deb42f6a2" />
+
+- sonar
+<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/e037f6fa-f7ea-4494-b516-80ce98e4df15" />
+
+- stars
+<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/0da636cc-87f8-42c0-affc-d8ef2e80b9b1" />
+
+- cinder
+<img width="800" height="450" alt="imagen" src="https://github.com/user-attachments/assets/b05d2e2c-4f8e-4c1c-94fc-de4084a877e5" />
+
+</details>
+
+<details>
+<summary>Click here to show the tooltip vignettes</summary>
+
+- circular
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/59a23a26-15d0-44d1-8b36-d51b319e0b38" />
+
+- hole
+<img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/dbeeb22f-bcc2-4bf9-a66e-d396e18a3b3c" />
 
 </details>
 
