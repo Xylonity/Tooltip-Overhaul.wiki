@@ -207,6 +207,15 @@ Regarding the mod’s content, so far it includes the following:
 - cinder
 <img width="600" height="338" alt="imagen" src="https://github.com/user-attachments/assets/9b4c0c5c-3d10-4c59-aa1c-4588d0f7d8a0" />
 
+- fireflies
+<img width="800" height="450" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_50727a44-3613-4260-a919-72c0a65fb6b2.gif" />
+
+- bubbles
+<img width="800" height="450" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_bc2279f7-9943-4f52-9839-fd6bd6d1ff10.gif" />
+
+- crystals
+<img width="800" height="450" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_bea809ef-8da8-4504-900d-11db6c4740be.gif" />
+
 </details>
 
 <details>
