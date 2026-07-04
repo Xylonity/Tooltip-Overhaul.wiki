@@ -45,7 +45,20 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
 
 ---
 
-## 3. JSON Structure
+## 3. In-game config screen
+
+Starting with version 1.5.0, a config screen is included for easily and visually editing all mod configurations, both global and specific. For specific settings (only those in Tooltip Overhaul's custom_frames.json file, other mods that add their own JSON must edit it directly), a categorized layout and a live preview that updates with every change are also included, allowing for much faster design of custom tooltips.
+
+
+https://github.com/user-attachments/assets/6604c34b-7bcb-4607-8972-d7812875f516
+
+<img width="800" height="450" alt="ezgif-3fb8a533e28773b6" src="https://github.com/user-attachments/assets/d2485bf7-2e19-4950-8185-342afb15e90d" />
+<img width="800" height="450" alt="ezgif-3fbbec8905bc9429" src="https://github.com/user-attachments/assets/62d63935-5f02-471e-b4a0-fe4613bd0ead" />
+
+
+---
+
+## 4. JSON Structure
 
 > **Note:** JSON does not support comments. If you copy an example that contains `//` or `/* */`, remove them before using.
 
@@ -82,6 +95,9 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
       "tags": [
         "minecraft:axes"
       ],
+
+      // Literal item rarity (or rarities) name this template applies to.
+      "rarity": "common",
 
       // Namespace (modid) that this configuration applies to.
       // All items within the specified namespace will use this custom tooltip.
@@ -194,6 +210,22 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
       // Default: global config value.
       "previewPanelModel": "default",
 
+      // Shape of the inner frame corners.
+      // Options: default, rounded, bevel, inner, cut, thick, bracket, block, notch, weld, gem
+      // Default: global config value.
+      "innerFrameCornerType": "default",
+      // Shape of the background corners.
+      // Options: default, square, rounded, notch
+      // Default: global config value.
+      "backgroundCornerType": "default",
+
+      // In/out animation played when the tooltip appears/disappears.
+      // Options: fade, pop, rise, unfold, zoom, slide, swing, emerge, squash, card and shake
+      // Default: none
+      "tooltipAppearAnimation": "none",
+      // Duration of the appear/disappear animation in seconds, e.g. 0.15.
+      "tooltipAnimationDuration": 0.15,
+
       // Toggleable features:
       "showSecondPanel": true,        // Show or hide the secondary panel.
       "showRating": true,             // Show or hide the rating text.
@@ -221,6 +253,8 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
 
 * texture
 * items
+* rarity
+* rarities
 * tags
 * namespace
 * itemRating
@@ -249,12 +283,16 @@ Any mod or texture pack can add compatibility without needing Tooltip Overhaul a
 * gradientColors
 * particles
 * specialEffect
+* innerFrameCornerType
+* backgroundCornerType
 * vignettes
 * usePlayerSkinInPreview
 * previewPanelModel
 * showSecondPanel
 * showRating
 * showShadow
+* tooltipAppearAnimation
+* tooltipAnimationDuration
 * disableIcon
 * disableScrolling
 * disableDividerLine
