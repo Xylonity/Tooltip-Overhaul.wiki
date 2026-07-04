@@ -21,6 +21,6 @@ dependencies {
     implementation "dev.xylonity.tooltipoverhaul:tooltipoverhaul-common-${minecraft_version}:${tooltipoverhaul_version}"
 
     // Forge implementation example
-    implementation fg.deobf("dev.xylonity.tooltipoverhaul:tooltipoverhaul-forge-1.20.1:1.1.0")
+    implementation fg.deobf("dev.xylonity.tooltipoverhaul:tooltipoverhaul-forge-1.20.1:1.5.0")
 }
 ```
