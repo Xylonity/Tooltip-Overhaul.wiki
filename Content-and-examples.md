@@ -220,6 +220,17 @@ Regarding the mod’s content, so far it includes the following:
 
 </details>
 
+<details>
+<summary>Click here to show the tooltip appear animations</summary>
+
+- fade
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_48fc295c-19d5-448d-8363-9fcc532120a2.gif" />
+
+- pop
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_2188bce6-74c5-40c3-bcf5-d0f22dfa7fb9.gif" />
+
+</details>
+
 ---
 ## 1. JSON examples (custom_frames.json) for specific cases
 
