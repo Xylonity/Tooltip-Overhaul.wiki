@@ -227,7 +227,72 @@ Regarding the mod’s content, so far it includes the following:
 <img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_48fc295c-19d5-448d-8363-9fcc532120a2.gif" />
 
 - pop
-<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_2188bce6-74c5-40c3-bcf5-d0f22dfa7fb9.gif" />
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_ff1b0797-8fc4-4fe3-8bb0-f508fe3a4064.gif" />
+
+- rise
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_963e1610-587e-4ba4-8b3c-a3054ad4adfc.gif" />
+
+- unfold
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_963e1610-587e-4ba4-8b3c-a3054ad4adfc.gif" />
+
+- zoom
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_c96dd448-1171-48af-b7ca-4db2af12e1c1.gif" />
+
+- slide
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_f936790c-b1b2-4e4f-95f3-405a212f6a5f.gif" />
+
+- swing
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_7ec82a7e-0972-465e-bb37-2493cdc899cf.gif" />
+
+- emerge
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_2bb03399-c62c-48b3-a437-c475e49ee63d.gif" />
+
+- squash
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_8dcbb067-ca3e-47bd-8444-1c96d748862e.gif" />
+
+- card
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_eaafe36a-2c90-4a95-a4eb-568c7bb64500.gif" />
+
+- shake
+<img width="600" height="338" alt="imagen" src="https://media.forgecdn.net/attachments/description/1327508/description_193d899e-fd7b-4272-a3ae-ba51ab30f89a.gif" />
+
+</details>
+
+<details>
+<summary>Click here to show the tooltip corner types</summary>
+
+- default
+<img width="282" height="135" alt="imagen" src="https://github.com/user-attachments/assets/6300feec-a25d-43f0-8276-22e54df1ccc4" />
+
+- rounded
+<img width="287" height="135" alt="imagen" src="https://github.com/user-attachments/assets/b2263fb8-cf4d-474d-a4d4-b9a44b5373c0" />
+
+- bevel
+<img width="286" height="137" alt="imagen" src="https://github.com/user-attachments/assets/76e45a09-21c3-4495-a640-1ed66e49aa02" />
+
+- inner
+<img width="288" height="141" alt="imagen" src="https://github.com/user-attachments/assets/84cff9f1-40ce-46d5-84e4-a6c11605198e" />
+
+- cut
+<img width="267" height="131" alt="imagen" src="https://github.com/user-attachments/assets/13b0f021-6656-4835-a649-10d0b825b142" />
+
+- thick
+<img width="287" height="138" alt="imagen" src="https://github.com/user-attachments/assets/fdb15829-d8bc-43be-a44a-a43b4d25221d" />
+
+- bracket
+<img width="281" height="132" alt="imagen" src="https://github.com/user-attachments/assets/d577b45a-a4c4-49b3-a917-c74fe8c7c807" />
+
+- block
+<img width="282" height="132" alt="imagen" src="https://github.com/user-attachments/assets/875307f1-3f5e-4adb-898d-a06e2c75372f" />
+
+- notch
+<img width="280" height="132" alt="imagen" src="https://github.com/user-attachments/assets/df3260fd-aa29-41fb-bd21-c3de90a14cdd" />
+
+- weld
+<img width="267" height="121" alt="imagen" src="https://github.com/user-attachments/assets/c3411c25-8510-41d8-a59d-a43d7c6cf501" />
+
+- gem
+<img width="287" height="142" alt="imagen" src="https://github.com/user-attachments/assets/f8f0d98e-246b-4608-8496-8aecdf664042" />
 
 </details>
 
