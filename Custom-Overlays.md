@@ -1,4 +1,4 @@
-# Creating Custom Frames
+# Creating Custom Overlays
 
 Even thought there are default frames, you can create as many **custom frames** as you want for Tooltip Overhaul.  
 Below is a step-by-step explanation of how to design them.
@@ -7,11 +7,11 @@ Below is a step-by-step explanation of how to design them.
 
 ## 1. File placement and modid usage
 
-You can use **any existing modid** for your custom frames. Create a texture pack with the modid `tooltipoverhaul`. Inside it, add the texture files wherever you want, for example: `assets/_<modid>_/textures/overlay/...`. 
+Tooltip Overhaul automatically searches the path `assets/_<modid>_/textures/overlay/...` for any available texture, and displays the textures as previews through the ingame configuration screen. 
 
-Let's suppose we dragged a frame overlay inside `assets/biomancy/textures/overlay/testing_frame.png` in our texture pack. To use it, in your _custom_frames.json_, just call the texture this way:
+This means that _any_ modid can be used, regardless of whether it exists as a separate mod or not. For this very reason, it is recommended to maintain correct syntax. If you make a resource pack for Tooltip Overhaul, it is better to use the modid **tooltipoverhaul**, to avoid possible conflicts with other mods.
 
- _"texture": "biomancy:textures/overlay/testing_frame.png"_
+Dedicated mods can use their own modid without a problem.
 
 ---
 
@@ -22,7 +22,7 @@ The base template size is **132**x**132n**, where:
 - **132** x **132** is the size of a single frame
 - **n** is the total number of frames stacked vertically (just for animated overlays)
 
-The mod automatically detects the number of frames based on the image height, so you don’t need to set anything manually if you're making an animated overlay.
+Tooltip Overhaul automatically detects the number of frames based on the image height, so you don’t need to set anything manually if you're making an animated overlay.
 
 ---
 
