@@ -1,16 +1,7 @@
 # Welcome to the Tooltip Overhaul Wiki!
 
-Here you’ll find all the relevant information about the mod and how to configure it.  
-Use the categories on the **right side** of this page to navigate between sections.
+The mod's content is specified on the [modpage](https://www.curseforge.com/minecraft/mc-mods/tooltip-overhaul). This wiki is intended for the technical side, covering how to make custom custom_frames.json files and custom frame textures.
 
-Inside, you’ll find detailed explanations on:
-
-- Creating **custom frames** from scratch  
-- Configuring **specific items** with special effects
-- Adding **custom overlays** and unique visual styles  
-
-Everything is explained throughly so you can get the most out of Tooltip Overhaul.
-
-<br><br>
+Lets get out the most of Tooltip Overhaul!
 
 _Every tooltip, more modern, sharper, cleaner._
