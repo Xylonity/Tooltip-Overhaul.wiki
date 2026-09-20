@@ -96,7 +96,7 @@ The ingame editors provide:
 <img alt="imagen" src="https://github.com/user-attachments/assets/7d56ab90-2b75-4d0d-98a0-9cc114d4de23" />
 
 
-#### As you can see, it is a very simple process. You simply have to create an empty file so that Tooltip Overhaul detects it, configure everything you want ingame, and once you are done, copy and paste it into the original file. 
+As you can see, it is a very simple process. You simply have to create an empty file so that Tooltip Overhaul detects it, configure everything you want ingame, and once you are done, copy and paste it into the original file. 
 
-#### This is done because modifying files at runtime is not safe for quite a few reasons, and if the mod is updated, the player's configurations are lost, so making copies is necessary. It's a system quite similar to how conventional configuration systems work (like toml). The differnece is that these are created by code, and the json comes already defines inside the mod.
+This is done because modifying files at runtime is not safe for quite a few reasons, and if the mod is updated, the player's configurations are lost, so making copies is necessary. It's a system quite similar to how conventional configuration systems work (like toml). The differnece is that these are created by code, and the json comes already defines inside the mod.
 
