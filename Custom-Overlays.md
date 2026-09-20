@@ -7,9 +7,9 @@ Below is a step-by-step explanation of how to design them.
 
 ## 1. File placement and modid usage
 
-Tooltip Overhaul automatically searches the path `assets/_<modid>_/textures/overlay/...` for any available texture, and displays the textures as previews through the ingame configuration screen, so it's mandatory to use that exact path.
+Tooltip Overhaul automatically searches the path `assets/_<modid>_/textures/overlay/...` for any available texture, and shows the found textures as previews through the ingame configuration screen. As such, using other paths to store frame overlays is not prohibited, since paths can be written manually, but it's highly recommended to use the specified one so that everything works correctly.
 
-This means that _any_ modid can be used, regardless of whether it exists as a separate mod or not. For this very reason, it is recommended to maintain correct syntax. If you make a resource pack for Tooltip Overhaul, it is better to use the modid **tooltipoverhaul**, to avoid possible conflicts with other mods.
+This means that _any_ modid can be used, regardless of whether it exists as a separate mod or not. For this very reason, it is recommended to maintain correct syntax. If you make a texturepack for Tooltip Overhaul, it is better to use the modid **tooltipoverhaul**, to avoid possible conflicts with other mods.
 
 Dedicated mods can use their own modid without a problem.
 
