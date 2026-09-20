@@ -98,5 +98,21 @@ The ingame editors provide:
 
 As you can see, it is a very simple process. You simply have to create an empty file so that Tooltip Overhaul detects it, configure everything you want ingame, and once you are done, copy and paste it into the original file. 
 
-This is done because modifying files at runtime is not safe for quite a few reasons, and if the mod is updated, the player's configurations are lost, so making copies is necessary. It's a system quite similar to how conventional configuration systems work (like toml). The differnece is that these are created by code, and the json comes already defines inside the mod.
+This is done because modifying files at runtime is not safe for quite a few reasons, and if the mod is updated, the player's configurations are lost, so making copies is necessary. It's a system quite similar to how conventional configuration systems work (like toml). The difference is that these are created by code, and the json comes already defines inside the mod.
+
+
+---
+
+## 5. Creating Custom Templates
+
+Templates are a simple way to allow multiple items to share several common configurations but with specific changes. For example, let's say I want to keep my Excalibur's effect and give it to the vanilla diamond sword, but with a different frame. I can create a template with the Excalibur's data, assign it to the diamond sword, and simply change the frame.
+
+### Creating a template based off an existing item
+<img alt="imagen" src="https://github.com/user-attachments/assets/93753c43-0444-47c3-bd42-4168bf909476" />
+
+### Applying the template to a diamond sword
+<img alt="imagen" src="https://github.com/user-attachments/assets/a3c4f636-890b-4bce-accc-db5059bf6476" />
+
+### Done!
+<img alt="imagen" src="https://github.com/user-attachments/assets/c6839e4e-ce3a-4195-b7c5-2e494cd150a4" />
 
