@@ -1,48 +1,102 @@
 # Configuration Guide
 
-There are two configuration layers: a **global configuration** that applies to every tooltip and a **per-item/per-tag/per-namespace/per-rarity configuration** for specific items. Regardless of what you want to configure, Tooltip Overhaul's ingame configuration will be used.
+Tooltip Overhaul has two configuration layers:
+
+1. **Global configuration**, which applies to every tooltip unless overridden.
+2. **Specific configuration**, which targets individual items, tags, namespaces (mod IDs), or rarities, among extra conditions.
+
+Both layers are managed through Tooltip Overhaul's in-game configuration screen.
 
 ---
 
 ## 1. Global Configuration
 
-**File path**  
-config/tooltipoverhaul/tooltipoverhaul.toml
+**File path:** `config/tooltipoverhaul/tooltipoverhaul.toml`
 
-**Usage**  
-The global configuration changes all tooltips at once:
+The global configuration sets the default behavior for all tooltips, including:
 
-- Position of the preview panel
-- Change the divider line design
-- Enable/disable 3D item preview
+- Preview panel position
+- Divider line style
+- 3D item preview on/off
 - Text alignment and position
 - Tooltip layout
-- etc.
+- Other general options
 
-> **Note:** Keep in mind that the global configuration has lower priority than the specific configuration.
-If an item has a custom frame (as defined below), the configuration of that custom frame will take precedence over the global one. If a certain specific option is defined as "Inherit", the global configuration will be applied instead.
-
----
-
-## 2. Per-item / Per-tag / Per-namespace / Per-rarity Configuration
-
-This allows you to target specific items, tags, rarities or modids (namespaces) and customize their tooltip's appearance, using a file called `custom_frames.json`.
-
-For context, Tooltip Overhaul saves all custom_frames.json files from all mods (including itself) when loading the game and reloading resources. Since files cannot be easily manipulated from the resources folder, Tooltip Overhaul creates a copy of its internal custom_frames.json and saves it to the path ``config/tooltipoverhaul/custom_frames.json``, easily accessible to the player.
-
-Through the ingame configuration screen (which is the global configuration), you can access the custom frames configuration screen. If only Tooltip Overhaul's custom frames are detected, you go directly to its configuration. If more files are detected, you go to a special screen to choose which file to modify.
-
-If you are a mod developer or someone who is going to create custom frames to later republish them, you are probably wondering how you can customize your own custom frames from within the game. Simply create an empty file at ``assets/<modid>/tooltipoverhaul/custom_frames.json`` (if you are creating a resource pack, you can simply write anything as the modid, but it is recommended to put something that doesnt exist to avoid conflicts), access the custom frames configuration from the game, and your file will be detected. When it is detected and you go to modify it, Tooltip Overhaul will create a copy (as it did with its own custom frames json file) so that you can manipulate the file. When you finish making the configurations you had planned, you can copy the resulting custom_frames.json from your mod (at the path config/tooltipoverhaul/overrides/<modid>/custom_frames.json) and replace it in your internal resources path (assets/<modid>/...).
-
+> The global configuration has the lowest priority. If an item has a custom frame, that frame's settings override the global settings. If a specific option is set to `Inherit`, the global value is used instead.
 
 ---
 
-## 3. In-game config screen
+## 2. Specific Configuration
 
-Starting with version 1.5.0, a config screen is included for easily and visually editing all mod configurations, both global and specific. For specific settings (only those in Tooltip Overhaul's custom_frames.json file, other mods that add their own JSON must edit it directly), a categorized layout and a live preview that updates with every change are also included, allowing for much faster design of custom tooltips.
+Specific configuration lets you customize the tooltip appearance of particular items, tags, rarities, or namespaces (mod IDs). It uses files named `custom_frames.json`.
+
+When the game starts or resources are reloaded, Tooltip Overhaul scans all mods and resource packs (including itself) for `custom_frames.json` files. Because files inside mods and resource packs cannot be edited at runtime in a feasible way, Tooltip Overhaul creates editable copies in the `config` folder:
+
+- Tooltip Overhaul's own file is copied to `config/tooltipoverhaul/custom_frames.json`.
+- Other detected files can be copied to `config/tooltipoverhaul/overrides/<modid>/custom_frames.json` when you choose to edit them.
+
+To access these files ingame:
+
+1. Open Tooltip Overhaul's configuration screen (that's the global configuration).
+2. Top right of the screen, open the custom frames configuration.
+3. If only Tooltip Overhaul's custom frames are detected, you are taken directly to its editor.
+4. If multiple files are detected, you first choose which file to edit.
+
+### For Mod Developers and Resource Pack Authors
+
+If you are creating custom frames for a mod or resource pack:
+
+1. Create the following empty file at:
+   `assets/<modid>/tooltipoverhaul/custom_frames.json`
+   For a resource pack, use any namespace that is unlikely to conflict with an existing mod.
+2. Launch the game and open the custom frames configuration. Your file will be detected.
+3. When you choose to edit it, Tooltip Overhaul creates an editable copy at:
+   `config/tooltipoverhaul/overrides/<modid>/custom_frames.json`
+4. Make your changes ingame.
+5. When finished, copy the resulting `custom_frames.json` back into your mod or resource pack at:
+   `assets/<modid>/tooltipoverhaul/custom_frames.json`
+
+---
+
+## 3. In-Game Config Screen
+
+Starting with version **2.0.0**, Tooltip Overhaul is fully customizable through the ingame editors. This means you no longer need to know any technical names from the ``.toml`` or ``.json`` files. Everything is done through a graphical interface, and because there are so many configuration entries, attempting to configure the mod by manually editing files would be impractical and error-prone.
+
+The ingame editors provide:
+1. A categorized layout for all configurations, whether they are global or specific
+2. A live preview that updates with every change you make to the tooltip's appearance
+3. Automatic handling of overrides for other mods and resource packs
+4. Automatic drafts and backups
+
+<img alt="imagen" src="https://github.com/user-attachments/assets/ea3fd7e3-4016-4e95-a2f6-cbeb8f360ff2" />
+
+---
+
+## 4. Creating Custom Frames for my Mod or Resourcepack
+
+### Create an empty file called ``custom_frames.json`` at ``assets/<modid>/tooltipoverhaul/custom_frames.json``
+<img alt="imagen" src="https://github.com/user-attachments/assets/93c4e710-5ba0-4fad-b1ac-18efc7c2ecfe" />
+
+### Access the custom frames tab inside Tooltip Overhaul's config
+<img alt="imagen" src="https://github.com/user-attachments/assets/7357feb8-c6b4-4e4c-9255-35a9839009fa" />
+
+### Select your detected file and press ``edit frames``
+<img alt="imagen" src="https://github.com/user-attachments/assets/f56ca271-d5eb-4551-ba4f-eecd94444fc2" />
+
+### Do your thing
+<img alt="imagen" src="https://github.com/user-attachments/assets/fa6729d6-f106-4cb1-8c24-5e2ea71bf66a" />
+
+### Save your edits
+<img alt="imagen" src="https://github.com/user-attachments/assets/f865a345-c2c9-4f8d-9805-ff6d64988581" />
+
+### Go to ``config/tooltipoverhaul/overrides/<modid>/custom_frames.json`` and copy the resulting file
+<img alt="imagen" src="https://github.com/user-attachments/assets/b937fe24-30d3-406a-80c9-7c73311ae2d4" />
+
+### Update your internal ``custom_frames.json`` file and enjoy
+<img alt="imagen" src="https://github.com/user-attachments/assets/7d56ab90-2b75-4d0d-98a0-9cc114d4de23" />
 
 
-https://github.com/user-attachments/assets/6604c34b-7bcb-4607-8972-d7812875f516
+#### As you can see, it is a very simple process. You simply have to create an empty file so that Tooltip Overhaul detects it, configure everything you want ingame, and once you are done, copy and paste it into the original file. 
 
-<img width="800" height="450" alt="ezgif-3fb8a533e28773b6" src="https://github.com/user-attachments/assets/d2485bf7-2e19-4950-8185-342afb15e90d" />
-<img width="800" height="450" alt="ezgif-3fbbec8905bc9429" src="https://github.com/user-attachments/assets/62d63935-5f02-471e-b4a0-fe4613bd0ead" />
+#### This is done because modifying files at runtime is not safe for quite a few reasons, and if the mod is updated, the player's configurations are lost, so making copies is necessary. It's a system quite similar to how conventional configuration systems work (like toml). The differnece is that these are created by code, and the json comes already defines inside the mod.
+
