@@ -125,3 +125,5 @@ You can also create new templates without necessarily being based on already con
 
 ## 6. Complete creative freedom
 <img alt="imagen" src="https://github.com/user-attachments/assets/31a71687-1908-40a2-ba80-4121a040b9fe" />
+<img alt="imagen" src="https://github.com/user-attachments/assets/4495328c-23b9-4f17-a9b7-69acb046c3af" />
+<img alt="imagen" src="https://github.com/user-attachments/assets/89267b77-8341-4ba9-b86e-bcb5d8f2a58d" />
