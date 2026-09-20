@@ -116,3 +116,12 @@ Templates are a simple way to allow multiple items to share several common confi
 ### Done!
 <img alt="imagen" src="https://github.com/user-attachments/assets/c6839e4e-ce3a-4195-b7c5-2e494cd150a4" />
 
+### New templates can be created too
+<img alt="imagen" src="https://github.com/user-attachments/assets/71aa65d6-a916-412e-98e2-fc94c820f840" />
+
+You can also create new templates without necessarily being based on already configured data, and you can even create templates of templates for maximum customization.
+
+---
+
+## 6. Complete creative freedom
+<img alt="imagen" src="https://github.com/user-attachments/assets/31a71687-1908-40a2-ba80-4121a040b9fe" />
